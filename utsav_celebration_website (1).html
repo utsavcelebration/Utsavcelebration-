@@ -1,0 +1,458 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Utsav Celebration — Make your celebration grand</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --orange: #FFA07A; /* light orange */
+      --red: #FF3737;    /* vivid red */
+      --bg: #0b0b0b;
+      --muted: #bfbfbf;
+      --glass: rgba(255,255,255,0.03);
+      --max-width: 1100px;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:Inter,system-ui,Arial;background:var(--bg);color:#fff}
+    a{color:inherit;text-decoration:none}
+    .container{max-width:var(--max-width);margin:0 auto;padding:24px}
+
+    /* NAV */
+    header{position:sticky;top:0;z-index:40;background:linear-gradient(180deg, rgba(0,0,0,0.35), rgba(0,0,0,0.2));backdrop-filter: blur(6px);}
+    .nav{display:flex;align-items:center;justify-content:space-between;padding:12px 0}
+    .brand{display:flex;align-items:center;gap:12px}
+    .brand img{width:64px;height:64px;object-fit:contain;border-radius:8px}
+    .brand h1{font-family:Playfair Display, serif;margin:0;font-weight:700;color:var(--orange)}
+    nav ul{display:flex;gap:18px;margin:0;padding:0;list-style:none;align-items:center}
+    nav li{font-weight:600;color:var(--muted)}
+    .cta{display:flex;gap:8px}
+    .btn{padding:10px 16px;border-radius:8px;font-weight:600;cursor:pointer;border:2px solid transparent}
+    .btn-quote{background:transparent;color:var(--orange);border-color:var(--orange)}
+    .btn-book{background:linear-gradient(90deg,var(--orange),var(--red));color:#111}
+
+    /* HERO */
+    .hero{display:flex;gap:32px;align-items:center;padding:56px 0}
+    .hero-left{flex:1}
+    .eyebrow{color:var(--orange);font-weight:700;letter-spacing:1px}
+    .hero h2{font-family:Playfair Display, serif;font-size:44px;margin:12px 0 14px;color:linear-gradient(var(--orange),var(--red));line-height:1.05}
+    .hero p{color:var(--muted);font-size:16px;max-width:70%}
+    .hero .hero-ctas{margin-top:18px;display:flex;gap:12px}
+
+    .hero-right{flex:1;display:flex;justify-content:center}
+    .hero-card{width:380px;height:380px;border-radius:18px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(0,0,0,0.25));display:flex;align-items:center;justify-content:center;box-shadow:0 6px 30px rgba(0,0,0,0.6);overflow:hidden}
+    .hero-card img{width:100%;height:100%;object-fit:cover}
+
+    /* SECTIONS */
+    section{padding:48px 0;border-top:1px solid rgba(255,255,255,0.03)}
+    .section-title{display:flex;align-items:baseline;gap:12px}
+    .section-title h3{margin:0;font-family:Playfair Display, serif;color:var(--orange)}
+    .grid{display:grid;gap:18px}
+
+    /* Services */
+    .services .grid{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+    .service{background:var(--glass);padding:18px;border-radius:12px;min-height:140px}
+    .service h4{margin:0 0 8px}
+    .service p{margin:0;color:var(--muted);font-size:14px}
+
+    /* Packages */
+    .packages .grid{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(0,0,0,0.22));padding:18px;border-radius:14px;border:1px solid rgba(255,255,255,0.04)}
+    .tier{font-family:Playfair Display, serif;font-size:20px;margin:0}
+    .price{font-weight:700;font-size:20px;margin:10px 0}
+    .features{color:var(--muted);font-size:14px}
+
+    /* Customization form */
+    form{display:grid;gap:12px}
+    label{font-size:13px;color:var(--muted)}
+    input[type=text],input[type=email],select,textarea{padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.06);background:transparent;color:#fff}
+    textarea{min-height:120px}
+
+    /* Contact */
+    .contact-grid{display:grid;grid-template-columns:1fr 360px;gap:24px}
+    .info{background:var(--glass);padding:18px;border-radius:12px}
+
+    footer{padding:28px 0;color:var(--muted);text-align:center}
+
+    /* small screens */
+    @media (max-width:900px){
+      .hero{flex-direction:column}
+      .hero p{max-width:100%}
+      .contact-grid{grid-template-columns:1fr}
+      nav ul{display:none}
+    }
+
+    /* subtle accent */
+    .accent{color:var(--red)}
+
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <img src="/mnt/data/1000301097.webp" alt="Utsav logo">
+        <div>
+          <h1>Utsav</h1>
+          <div style="font-size:12px;color:var(--muted);margin-top:-6px">celebration</div>
+        </div>
+      </div>
+
+      <nav>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#packages">Packages</a></li>
+          <li><a href="#customize">Customize</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="cta">
+        <button class="btn btn-quote" id="quoteBtn">Get Quote</button>
+        <button class="btn btn-book" id="bookBtn">Book Now</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="home" class="container hero">
+      <div class="hero-left">
+        <div class="eyebrow">Make your celebration grand</div>
+        <h2>Utsav Celebration — Events that create memories</h2>
+        <p>We craft unforgettable weddings, private parties and corporate events with bespoke packages for every budget. From gourmet catering to spectacular decor and live music — we bring your vision to life.</p>
+        <div class="hero-ctas">
+          <button class="btn btn-book" onclick="scrollToSection('customize')">Book Now</button>
+          <button class="btn btn-quote" onclick="openQuoteModal()">Get Quote</button>
+        </div>
+
+        <div style="display:flex;gap:12px;margin-top:18px;color:var(--muted)">
+          <div>
+            <strong style="color:var(--orange)">24/7 Support</strong>
+            <div style="font-size:13px">On-site assistance & planning</div>
+          </div>
+          <div>
+            <strong style="color:var(--orange)">Trusted Vendors</strong>
+            <div style="font-size:13px">Caterers, decorators & more</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="hero-card">
+          <!-- placeholder image - in real site replace with hero image -->
+          <img src="/mnt/data/1000301097.webp" alt="Utsav celebration sample">
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="container services">
+      <div class="section-title">
+        <h3>Services</h3>
+        <div style="color:var(--muted)">What we offer</div>
+      </div>
+
+      <div class="grid" style="margin-top:18px">
+        <div class="service card">
+          <h4>Catering</h4>
+          <p>Custom menus crafted by experienced chefs — from traditional favorites to international cuisine. Options for vegetarian, vegan and bespoke themes.</p>
+        </div>
+        <div class="service card">
+          <h4>Decoration</h4>
+          <p>Creative decor and floral design tailored to your theme — stage design, lighting, table styling and venue draping to make every corner picture-perfect.</p>
+        </div>
+        <div class="service card">
+          <h4>Sound & DJ</h4>
+          <p>Professional sound systems, live bands and DJs. Audio engineers and MCs to keep the energy high and the event smooth.</p>
+        </div>
+        <div class="service card">
+          <h4>Photography</h4>
+          <p>Experienced photographers and videographers capturing candid and cinematic moments — albums, prints and highlight reels available.</p>
+        </div>
+        <div class="service card">
+          <h4>Customized Packages</h4>
+          <p>Fully customizable packages so you only pay for what you need. Mix & match services to create a plan that fits your vision and budget.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PACKAGES -->
+    <section id="packages" class="container packages">
+      <div class="section-title">
+        <h3>Packages</h3>
+        <div style="color:var(--muted)">Choose a starting point</div>
+      </div>
+
+      <div class="grid" style="margin-top:18px">
+        <div class="card">
+          <p class="tier">Silver</p>
+          <p class="price">Starting at ₹35,000</p>
+          <div class="features">
+            <ul>
+              <li>Basic venue decor</li>
+              <li>Standard catering (3-course)</li>
+              <li>Photography (4 hours)</li>
+              <li>Sound setup</li>
+            </ul>
+          </div>
+          <div style="margin-top:12px"><button class="btn btn-quote" onclick="openQuoteModal('Silver')">Get Quote</button></div>
+        </div>
+
+        <div class="card">
+          <p class="tier">Gold</p>
+          <p class="price">Starting at ₹85,000</p>
+          <div class="features">
+            <ul>
+              <li>Enhanced decor & lighting</li>
+              <li>Premium catering</li>
+              <li>Photography & videography (6 hours)</li>
+              <li>DJ & live sound</li>
+            </ul>
+          </div>
+          <div style="margin-top:12px"><button class="btn btn-book" onclick="openQuoteModal('Gold')">Book Now</button></div>
+        </div>
+
+        <div class="card">
+          <p class="tier">Platinum</p>
+          <p class="price">Starting at ₹2,00,000</p>
+          <div class="features">
+            <ul>
+              <li>Full venue transformation</li>
+              <li>Gourmet multi-course dining</li>
+              <li>Full-day photography & film</li>
+              <li>Live entertainment & coordination</li>
+            </ul>
+          </div>
+          <div style="margin-top:12px"><button class="btn btn-book" onclick="openQuoteModal('Platinum')">Book Now</button></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CUSTOMIZE -->
+    <section id="customize" class="container">
+      <div class="section-title">
+        <h3>Customize Your Event</h3>
+        <div style="color:var(--muted)">Pick your preferences</div>
+      </div>
+
+      <div style="margin-top:18px" class="card">
+        <form id="customForm" onsubmit="submitCustomize(event)">
+          <div style="display:flex;gap:12px;flex-wrap:wrap">
+            <div style="flex:1;min-width:220px">
+              <label>Event Type</label>
+              <select id="eventType">
+                <option>Wedding</option>
+                <option>Birthday</option>
+                <option>Corporate</option>
+                <option>Private Party</option>
+              </select>
+            </div>
+            <div style="flex:1;min-width:220px">
+              <label>Preferred Package</label>
+              <select id="preferredPackage">
+                <option>Silver</option>
+                <option>Gold</option>
+                <option>Platinum</option>
+                <option>Custom</option>
+              </select>
+            </div>
+            <div style="flex:1;min-width:220px">
+              <label>Guests (approx.)</label>
+              <input type="text" id="guests" placeholder="e.g., 120">
+            </div>
+          </div>
+
+          <div style="display:flex;gap:12px;margin-top:12px;flex-wrap:wrap">
+            <div style="flex:1;min-width:220px">
+              <label>Catering Options</label>
+              <select id="catering">
+                <option>Veg Buffet</option>
+                <option>Non-Veg Buffet</option>
+                <option>Gourmet Plated</option>
+                <option>Live Stations</option>
+              </select>
+            </div>
+            <div style="flex:1;min-width:220px">
+              <label>Decoration Style</label>
+              <select id="decoration">
+                <option>Classic</option>
+                <option>Modern</option>
+                <option>Theme-based</option>
+                <option>Minimal</option>
+              </select>
+            </div>
+            <div style="flex:1;min-width:220px">
+              <label>Audio/Entertainment</label>
+              <select id="audio">
+                <option>DJ</option>
+                <option>Live Band</option>
+                <option>Background Music</option>
+              </select>
+            </div>
+          </div>
+
+          <div style="margin-top:12px">
+            <label>Additional Notes</label>
+            <textarea id="notes" placeholder="Tell us about colors, special requests, dates..."></textarea>
+          </div>
+
+          <div style="margin-top:12px;display:flex;gap:8px">
+            <button class="btn btn-book" type="submit">Request Quote</button>
+            <button class="btn btn-quote" type="button" onclick="resetCustomize()">Reset</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="container">
+      <div class="section-title">
+        <h3>Contact & About</h3>
+        <div style="color:var(--muted)">Get in touch</div>
+      </div>
+
+      <div class="contact-grid" style="margin-top:18px">
+        <div>
+          <div class="info">
+            <h4>About Utsav Celebration</h4>
+            <p style="color:var(--muted)">Utsav Celebration brings together experienced planners, trusted vendors and creative teams to deliver events that are both beautiful and well-executed. Our goal: make your celebration grand.</p>
+
+            <h4 style="margin-top:12px">Company Info</h4>
+            <p style="color:var(--muted)">Address: 123 Celebration Lane, City, State<br>Phone: +91 98765 43210<br>Email: <span class="accent">hello@utsavcelebration.com</span></p>
+
+            <h4 style="margin-top:12px">Hours</h4>
+            <p style="color:var(--muted)">Mon - Sun: 9:00am — 8:00pm (on-call 24/7)</p>
+          </div>
+
+          <div style="margin-top:12px;color:var(--muted);font-size:13px">Follow us on social media for the latest events and inspiration.</div>
+        </div>
+
+        <div>
+          <div class="card">
+            <h4>Send us a message</h4>
+            <form id="contactForm" onsubmit="submitContact(event)" style="margin-top:8px">
+              <label>Name</label>
+              <input type="text" id="contactName" placeholder="Your name" required>
+              <label>Email</label>
+              <input type="email" id="contactEmail" placeholder="you@example.com" required>
+              <label>Phone</label>
+              <input type="text" id="contactPhone" placeholder="+91 9...">
+              <label>Message</label>
+              <textarea id="contactMessage" placeholder="How can we help?" required></textarea>
+              <div style="margin-top:10px;display:flex;gap:8px">
+                <button class="btn btn-book">Send Message</button>
+                <button type="button" class="btn btn-quote" onclick="document.getElementById('contactForm').reset()">Reset</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <div>© <span id="year"></span> Utsav Celebration — Make your celebration grand</div>
+    </div>
+  </footer>
+
+  <!-- MODAL / JS -->
+  <div id="modal" style="position:fixed;inset:0;display:none;align-items:center;justify-content:center;background:rgba(0,0,0,0.6);z-index:80">
+    <div style="background:#0f0f0f;padding:20px;border-radius:12px;min-width:320px;max-width:520px;">
+      <h4 id="modalTitle">Request a Quote</h4>
+      <p style="color:var(--muted);margin-top:6px">Tell us a few details and we'll get back within 24 hours.</p>
+      <form id="quoteForm" onsubmit="submitQuote(event)" style="margin-top:12px;display:grid;gap:8px">
+        <input type="text" id="qname" placeholder="Your name" required>
+        <input type="email" id="qemail" placeholder="Email" required>
+        <input type="text" id="qphone" placeholder="Phone">
+        <select id="qpackage">
+          <option>Silver</option>
+          <option>Gold</option>
+          <option>Platinum</option>
+          <option>Custom</option>
+        </select>
+        <textarea id="qnotes" placeholder="Brief details (date, guests, location)"></textarea>
+        <div style="display:flex;gap:8px;justify-content:flex-end">
+          <button class="btn btn-book" type="submit">Send Request</button>
+          <button type="button" class="btn btn-quote" onclick="closeModal()">Close</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    document.getElementById('year').innerText = new Date().getFullYear();
+
+    function scrollToSection(id){
+      document.getElementById(id).scrollIntoView({behavior:'smooth',block:'start'});
+    }
+
+    // Modal
+    function openQuoteModal(packageName){
+      document.getElementById('modal').style.display = 'flex';
+      if(packageName) document.getElementById('qpackage').value = packageName;
+    }
+    function closeModal(){document.getElementById('modal').style.display='none'}
+
+    document.getElementById('quoteBtn').addEventListener('click', ()=> openQuoteModal());
+    document.getElementById('bookBtn').addEventListener('click', ()=> scrollToSection('customize'));
+
+    // Form handlers (demo only) — replace with real AJAX to backend
+    function submitQuote(e){
+      e.preventDefault();
+      const data = {
+        name: document.getElementById('qname').value,
+        email: document.getElementById('qemail').value,
+        phone: document.getElementById('qphone').value,
+        package: document.getElementById('qpackage').value,
+        notes: document.getElementById('qnotes').value
+      };
+      console.log('Quote request',data);
+      alert('Thanks ' + data.name + '! We received your quote request. Our team will contact you soon.');
+      closeModal();
+      document.getElementById('quoteForm').reset();
+    }
+
+    function submitContact(e){
+      e.preventDefault();
+      const data = {
+        name: document.getElementById('contactName').value,
+        email: document.getElementById('contactEmail').value,
+        phone: document.getElementById('contactPhone').value,
+        message: document.getElementById('contactMessage').value
+      };
+      console.log('Contact message',data);
+      alert('Message sent. Thanks ' + data.name + '!');
+      document.getElementById('contactForm').reset();
+    }
+
+    function submitCustomize(e){
+      e.preventDefault();
+      const details = {
+        eventType: document.getElementById('eventType').value,
+        package: document.getElementById('preferredPackage').value,
+        guests: document.getElementById('guests').value,
+        catering: document.getElementById('catering').value,
+        decoration: document.getElementById('decoration').value,
+        audio: document.getElementById('audio').value,
+        notes: document.getElementById('notes').value
+      };
+      console.log('Customize',details);
+      alert('Thanks! Your customization request was received. We will email a quote shortly.');
+      document.getElementById('customForm').reset();
+    }
+
+    function resetCustomize(){document.getElementById('customForm').reset();}
+
+    // Close modal on outside click
+    document.getElementById('modal').addEventListener('click', function(e){
+      if(e.target === this) closeModal();
+    });
+  </script>
+</body>
+</html>
